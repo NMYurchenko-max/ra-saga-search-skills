@@ -1,0 +1,53 @@
+{
+  "name": "ra-saga-search-skills",
+  "private": false,
+  "version": "0.0.1",
+  "description": "React. Поиск навыков с Redux Saga",
+  "main": "src/main.tsx",
+  "author": "N.Yurchenko <NMYurchenko@outlook.com>",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/NMYurchenko-max/ra-saga-search-skills/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NMYurchenko-max/ra-saga-search-skills.git"
+  },
+  "homepage": "https://github.com/NMYurchenko-max/ra-saga-search-skills#readme",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint \"src/**/*.ts?(x|js)\" --ext .ts,.tsx,.js,.jsx",
+    "lint:fix": "eslint \"src/**/*.ts?(x|js)\" --ext .ts,.tsx,.js,.jsx --fix",
+    "format": "prettier \"src/**/*.ts?(x|js)\" --write",
+    "preview": "vite preview",
+    "deploy": "gh-pages -d dist",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.9.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-redux": "^9.2.0",
+    "redux": "^5.0.1",
+    "redux-saga": "^1.3.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.36.0",
+    "@types/react": "^19.1.13",
+    "@types/node": "^24.5.2",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^5.0.3",
+    "eslint": "^9.36.0",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.21",
+    "gh-pages": "^6.3.0",
+    "prettier": "^3.6.2",
+    "typescript-eslint": "^8.44.1",
+    "typescript": "^5.9.2",
+    "globals": "^16.4.0",
+    "vite": "^7.1.2"
+  }
+}
